@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+assets/paulo/
+assets/citara/
+outputs/citara_sessao_paulo/bases_sem_logo/*.png
+outputs/citara_sessao_paulo/finais_com_logo/*.png
+outputs/citara_sessao_paulo/verticais/*.png
+outputs/citara_sessao_paulo/horizontais/*.png
+outputs/citara_sessao_paulo/quadradas/*.png
